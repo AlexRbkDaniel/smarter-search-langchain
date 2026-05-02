@@ -219,5 +219,4 @@ __marimo__/
 .idea
 
 # Downloaded resources (auto-fetched at runtime)
-resources/data/*.txt
-resources/data/*.pdf
+resources/data/*
